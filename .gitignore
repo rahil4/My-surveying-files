@@ -1,0 +1,30 @@
+# پایتون
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# محیط مجازی
+.venv/
+venv/
+env/
+
+# خروجی‌های بسته‌بندی
+build/
+dist/
+*.spec
+
+# stubهای کتابخانه‌ای فقط برای محیط توسعهٔ بدون GUI (لینوکس)
+.stubs/
+
+# ویرایشگرها / سیستم‌عامل
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# لاگ‌ها
+*.log
