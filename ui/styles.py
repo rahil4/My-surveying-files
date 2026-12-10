@@ -13,7 +13,13 @@ FONT_FAMILY = "Vazirmatn"
 STYLESHEET = """
 QMainWindow, QDialog {
     background: #f4f6f8;
+    color: #1f2937;
     font-size: 14px;
+}
+/* Explicit foreground avoids near-white form labels under Windows dark palettes. */
+QLabel {
+    color: #1f2937;
+    background: transparent;
 }
 QLabel#h1 {
     font-size: 18px;
